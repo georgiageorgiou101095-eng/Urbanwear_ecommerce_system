@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Your Cart | UrbanWear</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- =========================
+       Header
+  ========================== -->
+
+  <header class="header">
+    <a class="logo" href="index.html">
+      UrbanWear
+    </a>
+
+    <nav class="nav">
+      <a href="index.html">
+        Home
+      </a>
+
+      <a
+        class="cart-link active"
+        href="cart.html"
+      >
+        Cart
+        <span>🛒</span>
+        <b class="cart-count" data-cart-count>0</b>
+      </a>
+    </nav>
+  </header>
+
+
+  <!-- =========================
+       Cart Page
+  ========================== -->
+
+  <main class="cart-page">
+
+    <div class="cart-title">
+      <span>
+        Your Selection
+      </span>
+
+      <h1>
+        Shopping Cart
+      </h1>
+
+      <p>
+        Review your items before proceeding to checkout.
+      </p>
+    </div>
+
+
+    <div class="cart-layout">
+
+      <!--
+        Τα προϊόντα του cart δημιουργούνται
+        δυναμικά από το app.js.
+      -->
+
+      <section class="cart-items">
+        <div id="cart-content"></div>
+      </section>
+
+
+      <aside class="cart-summary">
+        <h2>
+          Order Summary
+        </h2>
+
+        <div class="summary-line">
+          <span>
+            Subtotal
+          </span>
+
+          <strong id="cart-subtotal">
+            €0.00
+          </strong>
+        </div>
+
+        <div class="summary-line">
+          <span>
+            Shipping
+          </span>
+
+          <strong>
+            Free
+          </strong>
+        </div>
+
+        <div class="summary-line summary-total">
+          <span>
+            Total
+          </span>
+
+          <strong id="cart-total">
+            €0.00
+          </strong>
+        </div>
+
+
+        <button
+          class="checkout-button"
+          id="checkout-button"
+          type="button"
+        >
+          Proceed to Checkout
+        </button>
+
+
+        <a
+          class="continue-shopping"
+          href="index.html"
+        >
+          ← Continue Shopping
+        </a>
+
+      </aside>
+
+    </div>
+
+  </main>
+
+
+  <!-- =========================
+       Footer
+  ========================== -->
+
+  <footer class="footer">
+    <a
+      class="logo footer-logo"
+      href="index.html"
+    >
+      UrbanWear
+    </a>
+
+    <p>
+      Contemporary essentials for everyday style.
+    </p>
+
+    <small>
+      © 2026 UrbanWear. All rights reserved.
+    </small>
+  </footer>
+
+
+  <!--
+    Η σειρά είναι υποχρεωτική:
+    πρώτα products.js και μετά app.js.
+  -->
+
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+
+</body>
+</html>
